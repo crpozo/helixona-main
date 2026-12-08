@@ -33,7 +33,7 @@ window.HELIXONA_SYSTEMS = [
         name: "Billing dashboard",
         icon: "billing",
         description: "Claim-level revenue, payments and aging from eClinicalWorks, by period, payer, provider and service.",
-        url: "https://crpozo.github.io/helixona-billing-dashboard/",
+        url: "https://dashboard.helixona.com/",
         status: "live",
         tags: ["finance", "eCW", "dashboard"],
         links: [
