@@ -48,6 +48,18 @@ window.HELIXONA_SYSTEMS = [
         status: "internal",
         tags: ["aws", "ops", "eCW connector"],
       },
+      {
+        name: "IV Schedule",
+        icon: "clinic",
+        description: "IV prescriptions per patient (prescribed, expiration, how many and which number) and the printable daily sheet for IV 1, IV 2 and IV 3.",
+        url: "https://6tqz7znjtca7toeypbsekqidyy0xjaaz.lambda-url.us-west-2.on.aws/",
+        status: "live",
+        tags: ["clinical", "iv", "eCW", "schedule", "print"],
+        links: [
+          { label: "Daily sheet", url: "https://6tqz7znjtca7toeypbsekqidyy0xjaaz.lambda-url.us-west-2.on.aws/day" },
+          { label: "Source", url: "https://github.com/crpozo/helixona-ivs-schedule" },
+        ],
+      },
     ],
   },
   {
