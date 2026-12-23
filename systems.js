@@ -1,8 +1,9 @@
 // Edit this list to add, remove or reorder tiles. No build step: save and push to main.
 //
-// icon:   "app" | "phone" | "bot" | "card" | "form" | "clinic" | "code" | "grid" | "globe" | "billing" | "spark"
+// icon:   "bot" | "form" | "billing" | "shield" | "schedule" | "spark" | "globe" | "clinic" | "people" | "app" | "phone" | "card" | "code" | "grid"
 // status: "live"     — public, ready to use
 //         "internal" — AWS service reachable by IP (may need the clinic network / VPN)
+//         "mockup"   — prototype with sample data
 //         "soon"     — placeholder, no link yet
 // links:  optional quick links shown inside the tile
 window.HELIXONA_SYSTEMS = [
@@ -12,7 +13,7 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "Bot administration",
         icon: "bot",
-        description: "Control panel for the eClinicalWorks connector bots: queue jobs, watch each run, review results and handle exceptions.",
+        description: "Queue eClinicalWorks jobs, monitor bot runs and resolve exceptions.",
         url: "http://54.189.175.233:5050/",
         status: "internal",
         tags: ["aws", "ops", "eCW connector"],
@@ -24,7 +25,7 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "Audit",
         icon: "form",
-        description: "Complete audit trail of every bot action in eClinicalWorks: what was written, when, by which job, and what was verified.",
+        description: "Review each bot action in eClinicalWorks and verify what changed.",
         url: "http://54.189.175.233:5050/audit",
         status: "internal",
         tags: ["aws", "ops", "eCW connector"],
@@ -32,7 +33,7 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "Billing dashboard",
         icon: "billing",
-        description: "Claim-level revenue, payments and aging from eClinicalWorks, by period, payer, provider and service.",
+        description: "Track claim revenue, payments and outstanding balances by payer.",
         url: "https://dashboard.helixona.com/",
         status: "live",
         tags: ["finance", "eCW", "dashboard"],
@@ -42,16 +43,16 @@ window.HELIXONA_SYSTEMS = [
       },
       {
         name: "Checks",
-        icon: "grid",
-        description: "Health checks for the connector: eCW access, read-back of notes and appointments, and the latest result of each.",
+        icon: "shield",
+        description: "Test eClinicalWorks access and confirm that notes and appointments load.",
         url: "http://54.189.175.233:5050/checks",
         status: "internal",
         tags: ["aws", "ops", "eCW connector"],
       },
       {
         name: "IV Schedule",
-        icon: "clinic",
-        description: "IV prescriptions per patient (prescribed, expiration, how many and which number) and the printable daily sheet for IV 1, IV 2 and IV 3.",
+        icon: "schedule",
+        description: "View IV prescriptions, expiration dates and remaining doses by patient.",
         url: "https://6tqz7znjtca7toeypbsekqidyy0xjaaz.lambda-url.us-west-2.on.aws/",
         status: "live",
         tags: ["clinical", "iv", "eCW", "schedule", "print"],
@@ -68,7 +69,7 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "Helixona AI",
         icon: "spark",
-        description: "Private AI assistant built on Claude, HIPAA compliant, for clinical and operational questions, drafting and summaries.",
+        description: "Ask clinical questions, draft documents and summarize notes with AI.",
         url: "https://ai.helixona.com/",
         status: "live",
         tags: ["ai", "assistant"],
@@ -81,7 +82,7 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "helixona.com",
         icon: "globe",
-        description: "The public website for patients and inquiries: services, the Complex Chronic program and contact.",
+        description: "Explore patient services, the Complex Chronic Program and contact options.",
         url: "https://helixona.com/",
         status: "live",
         tags: ["public", "website"],
@@ -94,17 +95,17 @@ window.HELIXONA_SYSTEMS = [
       {
         name: "Helixona EMR",
         icon: "clinic",
-        description: "Wireframe of the Helixona EMR (HCOS): sign in and walk through the clinical screens. Sample data only.",
+        description: "Walk through sign-in and clinical screens using sample patient records.",
         url: "https://crpozo.github.io/helixona-emr/login.html#/auth-01-signin",
-        status: "live",
+        status: "mockup",
         tags: ["emr", "clinical", "wireframe"],
       },
       {
         name: "Complex Chronic Program",
-        icon: "app",
-        description: "Clickable prototype of the nine-month program app: intake, surveys, registry, booking and payments. Sample data only.",
+        icon: "people",
+        description: "Try patient intake, surveys, booking and payments with sample data.",
         url: "https://crpozo.github.io/Helixona-Complex-Chronic-Program/",
-        status: "live",
+        status: "mockup",
         tags: ["patient", "staff", "mockup"],
         links: [
           { label: "All screens", url: "https://crpozo.github.io/Helixona-Complex-Chronic-Program/#/screens" },

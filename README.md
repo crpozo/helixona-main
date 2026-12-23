@@ -6,7 +6,7 @@ A single page that lists the Helixona systems running on AWS and the mockups. Pl
 
 | File | Purpose |
 |---|---|
-| `index.html` | The page (layout, styles, search). Rarely needs changes. |
+| `index.html` | The page (layout, styles, search, favorites, sorting, themes). Rarely needs changes. |
 | `systems.js` | **The list of systems.** Edit this to add, remove or reorder cards. |
 | `logo-on-dark.png`, `favicon.svg`, `banner.webp` | Brand assets. |
 
@@ -17,10 +17,10 @@ Open `systems.js` and add an entry inside the right group:
 ```js
 {
   name: "Name shown on the card",
-  icon: "bot",               // app | phone | bot | card | form | clinic | code | grid
+  icon: "bot",               // see the full list at the top of systems.js
   description: "One sentence about what it does.",
   url: "https://…",          // leave "" for a placeholder
-  status: "live",            // live | internal | soon
+  status: "live",            // live | internal | mockup | soon
   tags: ["ops"],             // optional
   links: [{ label: "Sub-page", url: "https://…" }],   // optional quick links
 }
