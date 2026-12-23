@@ -8,7 +8,7 @@ A single page that lists the Helixona systems running on AWS and the mockups. Pl
 |---|---|
 | `index.html` | The page (layout, styles, search). Rarely needs changes. |
 | `systems.js` | **The list of systems.** Edit this to add, remove or reorder cards. |
-| `logo-on-dark.png`, `favicon.svg`, `logo-on-light.png`, `glitter.webp` | Brand assets. |
+| `logo-on-dark.png`, `favicon.svg`, `banner.webp` | Brand assets. |
 
 ## Adding a system
 
